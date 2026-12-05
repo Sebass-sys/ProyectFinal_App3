@@ -1,0 +1,17 @@
+{
+    "name": "logitrans/ms-conductores",
+    "description": "Microservicio ms-conductores - LogiTrans Express",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "slim/slim": "^4.12",
+        "slim/psr7": "^1.6",
+        "illuminate/database": "^10.0",
+        "vlucas/phpdotenv": "^5.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
