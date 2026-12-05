@@ -9,7 +9,7 @@ use Slim\App;
 use Slim\Routing\RouteCollectorProxy;
 
 return function (App $app): void {
-    $app->get('/', fn ($req, $res) => ApiResponse::success($res, ['servicio' => 'ms-conductores'], 'Microservicio de conductores activo'));
+    $app->get('/', fn($req, $res) => ApiResponse::success($res, ['servicio' => 'ms-conductores'], 'Microservicio de conductores activo'));
 
     $app->group('/api/conductores', function (RouteCollectorProxy $g) {
         $g->get('', ConductorController::class . ':index');
